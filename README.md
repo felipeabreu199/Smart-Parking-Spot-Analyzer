@@ -1,6 +1,6 @@
 # Smart Parking Spot Analyzer
 
-![Demo](demo.gif)
+![project](projectgif.gif)
 
 
 A computer vision project for detecting available and occupied parking spaces using Python and OpenCV.
