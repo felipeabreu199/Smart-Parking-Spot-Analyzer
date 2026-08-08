@@ -2,7 +2,7 @@
 
 <img width="600" height="400" alt="projectgif" src="https://github.com/user-attachments/assets/7fe9518e-ed39-4be2-94c4-bc1567bbbcda" />
 
-A computer vision project for detecting available and occupied parking spaces using Python and OpenCV.
+A computer vision project for detecting available and occupied parking slots using Python and OpenCV.
 
 ## Overview.
 
