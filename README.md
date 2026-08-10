@@ -6,7 +6,7 @@ A computer vision project for detecting available and occupied parking slots usi
 
 ## Overview.
 
-This project analyzes a parking lot video and detects available and occupied parking spaces in real time. Parking spaces are manually selected using an interactive annotation tool and stored for later use. Each video frame is processed with computer vision techniques to estimate the occupancy of every parking spot and display the number of free and occupied spaces.
+This project analyzes a parking lot video and detects available and occupied parking spaces in real time. Parking spaces are manually selected using an interactive annotation tool and stored for later use. Each video frame is processed with computer vision techniques to estimate the occupancy of every parking spot and display the number of free and occupied slots.
 
 ## Features.
 
