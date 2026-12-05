@@ -1,4 +1,4 @@
-# Smart Parking Spot Analyzer.
+# Smart Parking Spot Analyzer. 
 
 <img width="600" height="400" alt="projectgif" src="https://github.com/user-attachments/assets/7fe9518e-ed39-4be2-94c4-bc1567bbbcda" />
 
